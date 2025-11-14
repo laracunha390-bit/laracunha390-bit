@@ -7,8 +7,8 @@
 }
 
 .cabecalho {
-    background: #D8BFD8;
-    color: #4B0082;
+    background: #dfe7eb;
+    color: 	#2d2278;
     padding: 2.5rem;
 	font-family: "Arial", sans-serif;
 }
@@ -27,7 +27,7 @@
 }
 
 .menu a {
-    color: #4B0082;
+    color: #2d2278;
     text-decoration: none;
     padding: 1rem;
 }
@@ -44,7 +44,33 @@
     border: 1px solid #ddd;
     border-radius: 5px;
 }
-
+/* CELULAR (até 480px) */
+@media (max-width: 480px) {
+    .navegacao {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .conteudo-principal {
+        flex-direction: column;
+    }
+    
+    .artigo {
+        flex: none; /* ocupa toda a largura */
+        width: 100%;
+    }
+    
+    .sidebar {
+        flex: none; /* fica abaixo */
+        width: 100%;
+    }
+}
 /* TABLET (768px+) */
 @media (min-width: 768px) {
     .navegacao {
