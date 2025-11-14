@@ -46,30 +46,39 @@
 }
 /* CELULAR (até 480px) */
 @media (max-width: 480px) {
+
+    /* CAIXA DO TOPO */
     .navegacao {
         flex-direction: column;
         justify-content: center;
         align-items: center;
+        text-align: center;
+        gap: 15px;
     }
-    
+
+    /* PETMAPS MAIOR E CENTRALIZADO */
+    .logo {
+        font-size: 28px;      /* aumenta */
+        font-weight: bold;
+        text-align: center;
+    }
+
+    /* MENU: UM DO LADO DO OUTRO */
     .menu {
-        flex-direction: column;
-        gap: 10px;
-    }
-    
-    .conteudo-principal {
-        flex-direction: column;
-    }
-    
-    .artigo {
-        flex: none; /* ocupa toda a largura */
+        display: flex;
+        flex-direction: row;   /* lado a lado */
+        justify-content: center;
+        align-items: center;
+        gap: 25px;             /* espaço entre eles */
         width: 100%;
     }
-    
-    .sidebar {
-        flex: none; /* fica abaixo */
-        width: 100%;
+
+    .menu a {
+        text-align: center;
     }
+}
+
+
 }
 /* TABLET (768px+) */
 @media (min-width: 768px) {
